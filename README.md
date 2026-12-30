@@ -2,9 +2,9 @@
 
 **Single Player**
 
-Το VenomTrainer είναι ένα trainer για το Ranch Simulator, σχεδιασμένο για Single Player χρήση, με εύκολες επιλογές για τα βασικά στοιχεία του ranch σας.
+VenomTrainer is a trainer for Ranch Simulator, designed for Single Player use, with easy options for the key parts of your ranch.
 
-## Χαρακτηριστικά
+## Features
 
 - **ALL CHEATS**
 - **Money**
@@ -20,19 +20,19 @@
 
 ## Premium
 
-Διαθέσιμο αποκλειστικά ως **Premium** με **$9.99** στο Ko-fi:
+Available exclusively as **Premium** for **$9.99** on Ko-fi:
 
-👉 **[Αγορά στο Ko-fi](https://ko-fi.com/s/dcab656db7)**
+👉 **[Buy on Ko-fi](https://ko-fi.com/s/dcab656db7)**
 
-## Οδηγίες χρήσης
+## How to Use
 
-1. Αγοράστε και κατεβάστε το VenomTrainer από τη σελίδα Ko-fi παραπάνω.
-2. Εκκινήστε το Ranch Simulator και φορτώστε το Single Player παιχνίδι σας.
-3. Ανοίξτε το VenomTrainer.
-4. Ενεργοποιήστε μόνο τις επιλογές που θέλετε, όπως Money, Health, Ammo, Fuel, Instant Crops, Animals+Eggs, Milk Full, Feeders, Easy Build ή Teleport Ranch.
-5. Επιστρέψτε στο παιχνίδι και συνεχίστε το ranch σας.
+1. Buy and download VenomTrainer from the Ko-fi page above.
+2. Start Ranch Simulator and load your Single Player game.
+3. Open VenomTrainer.
+4. Enable only the options you want, such as Money, Health, Ammo, Fuel, Instant Crops, Animals+Eggs, Milk Full, Feeders, Easy Build, or Teleport Ranch.
+5. Return to the game and continue your ranch.
 
-> Αυτό το repository είναι μόνο σελίδα παρουσίασης. Το trainer διατίθεται μέσω Ko-fi.
+> This repository is a showcase page only. The trainer is available through Ko-fi.
 
 ---
 
