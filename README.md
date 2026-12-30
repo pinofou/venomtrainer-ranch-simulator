@@ -22,7 +22,7 @@
 
 Διαθέσιμο αποκλειστικά ως **Premium** με **$9.99** στο Ko-fi:
 
-👉 **[Αγορά στο Ko-fi](https://ko-fi.com/pinofou)**
+👉 **[Αγορά στο Ko-fi](https://ko-fi.com/s/dcab656db7)**
 
 ## Οδηγίες χρήσης
 
